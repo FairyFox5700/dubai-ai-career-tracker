@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T05:03:00Z",
-  "live_job_count": 19,
-  "official_count": 12,
-  "linkedin_count": 7,
+  "generated_at": "2026-12-04T05:58:07Z",
+  "live_job_count": 21,
+  "official_count": 10,
+  "linkedin_count": 11,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -44,7 +44,7 @@
       "company": "Celonis",
       "kind": "greenhouse",
       "status": "ok",
-      "live_jobs": 2
+      "live_jobs": 0
     },
     {
       "company": "Palantir",
@@ -70,7 +70,7 @@
       "kind": "workday",
       "status": "error",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "jobs_preserved": 2
+      "jobs_preserved": 4
     },
     {
       "company": "Visa",
@@ -107,7 +107,7 @@
       "company": "LinkedIn discovery",
       "kind": "linkedin",
       "status": "ok",
-      "live_jobs": 10
+      "live_jobs": 19
     }
   ]
 }
