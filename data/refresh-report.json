@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T16:44:20Z",
-  "live_job_count": 27,
-  "official_count": 15,
-  "linkedin_count": 12,
+  "generated_at": "2026-12-09T18:58:40Z",
+  "live_job_count": 26,
+  "official_count": 13,
+  "linkedin_count": 13,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -11,7 +11,6 @@
     "Palantir",
     "AWS",
     "Salesforce",
-    "NVIDIA",
     "Cloudflare",
     "Elastic",
     "talabat",
@@ -19,6 +18,7 @@
     "LinkedIn discovery"
   ],
   "sources_failed": [
+    "NVIDIA",
     "Visa"
   ],
   "sources": [
@@ -67,8 +67,9 @@
     {
       "company": "NVIDIA",
       "kind": "workday",
-      "status": "ok",
-      "live_jobs": 2
+      "status": "error",
+      "error": "HTTPError: HTTP Error 429: Too Many Requests",
+      "jobs_preserved": 2
     },
     {
       "company": "Visa",
@@ -105,7 +106,7 @@
       "company": "LinkedIn discovery",
       "kind": "linkedin",
       "status": "ok",
-      "live_jobs": 17
+      "live_jobs": 21
     }
   ]
 }
