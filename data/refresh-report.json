@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T18:58:40Z",
-  "live_job_count": 26,
-  "official_count": 13,
-  "linkedin_count": 13,
+  "generated_at": "2026-12-10T20:54:10Z",
+  "live_job_count": 23,
+  "official_count": 14,
+  "linkedin_count": 9,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -56,7 +56,7 @@
       "company": "AWS",
       "kind": "amazon",
       "status": "ok",
-      "live_jobs": 6
+      "live_jobs": 7
     },
     {
       "company": "Salesforce",
@@ -69,7 +69,7 @@
       "kind": "workday",
       "status": "error",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "jobs_preserved": 2
+      "jobs_preserved": 3
     },
     {
       "company": "Visa",
@@ -106,7 +106,7 @@
       "company": "LinkedIn discovery",
       "kind": "linkedin",
       "status": "ok",
-      "live_jobs": 21
+      "live_jobs": 10
     }
   ]
 }
