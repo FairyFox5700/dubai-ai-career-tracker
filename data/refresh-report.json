@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T20:54:10Z",
-  "live_job_count": 23,
-  "official_count": 14,
-  "linkedin_count": 9,
+  "generated_at": "2026-12-11T21:58:48Z",
+  "live_job_count": 25,
+  "official_count": 13,
+  "linkedin_count": 12,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -62,7 +62,7 @@
       "company": "Salesforce",
       "kind": "workday",
       "status": "ok",
-      "live_jobs": 3
+      "live_jobs": 2
     },
     {
       "company": "NVIDIA",
@@ -106,7 +106,7 @@
       "company": "LinkedIn discovery",
       "kind": "linkedin",
       "status": "ok",
-      "live_jobs": 10
+      "live_jobs": 15
     }
   ]
 }
