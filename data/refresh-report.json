@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T21:58:48Z",
-  "live_job_count": 25,
+  "generated_at": "2026-12-12T20:45:02Z",
+  "live_job_count": 26,
   "official_count": 13,
-  "linkedin_count": 12,
+  "linkedin_count": 13,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -69,7 +69,7 @@
       "kind": "workday",
       "status": "error",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "jobs_preserved": 3
+      "jobs_preserved": 5
     },
     {
       "company": "Visa",
