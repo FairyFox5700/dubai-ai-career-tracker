@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T15:59:06Z",
-  "live_job_count": 21,
+  "generated_at": "2026-12-17T11:41:42Z",
+  "live_job_count": 16,
   "official_count": 12,
-  "linkedin_count": 9,
-  "total_with_stale": 24,
+  "linkedin_count": 4,
+  "total_with_stale": 21,
   "jobs": [
     {
       "id": "Databricks:8976028002",
@@ -123,7 +123,7 @@
       "open_status": "verified_open",
       "stale": false,
       "score": {
-        "total": 87,
+        "total": 86,
         "breakdown": {
           "hands_on_engineering": 20,
           "ai_cloud": 20,
@@ -131,7 +131,7 @@
           "customer_delivery": 15,
           "profile_skills": 6,
           "sponsorship": 6,
-          "freshness_source": 5
+          "freshness_source": 4
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
@@ -475,7 +475,7 @@
       "company": "The Greater Change",
       "title": "Senior AI Systems Engineer (Agentic & Smart Home)",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/senior-ai-systems-engineer-agentic-smart-home-at-the-greater-change-4488711111?position=8&pageNum=2&refId=zHOkWCsAqISOqyOEJ3R6ug%3D%3D&trackingId=RVvlSVArEG7CkdfDde27Ug%3D%3D",
+      "url": "https://ae.linkedin.com/jobs/view/senior-ai-systems-engineer-agentic-smart-home-at-the-greater-change-4488711111?position=5&pageNum=2&refId=D25Qk7DnJV14Bgzak3lUHQ%3D%3D&trackingId=mHYWEgIJIWyXgwDy%2FJXikw%3D%3D",
       "posted_at": "2026-11-07",
       "description_excerpt": "Senior AI Systems Engineer (Agentic & Smart Home)",
       "role_family": "ai_systems_engineering",
@@ -503,45 +503,12 @@
       }
     },
     {
-      "id": "LinkedIn:4500105401",
-      "source_id": "4500105401",
-      "company": "ByteDance",
-      "title": "Applied AI Architect - Enterprise Agent Vertical",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/applied-ai-architect-enterprise-agent-vertical-at-bytedance-4500105401?position=1&pageNum=0&refId=lifWQtN7a05%2FFBtSXc1U%2Bg%3D%3D&trackingId=sPhVYBUwK%2BqXJ95aDdn9Zw%3D%3D",
-      "posted_at": "2026-12-11",
-      "description_excerpt": "Applied AI Architect - Enterprise Agent Vertical",
-      "role_family": "ai_architecture",
-      "match_reason": "ai architecture with AI evidence",
-      "sponsorship_status": "employer_work_permit",
-      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
-      "compensation": null,
-      "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
-      "score": {
-        "total": 56,
-        "breakdown": {
-          "hands_on_engineering": 6,
-          "ai_cloud": 20,
-          "architecture": 15,
-          "customer_delivery": 3,
-          "profile_skills": 3,
-          "sponsorship": 6,
-          "freshness_source": 3
-        },
-        "sponsorship_red_flag": false,
-        "compensation_status": "not_posted"
-      }
-    },
-    {
       "id": "LinkedIn:4494698324",
       "source_id": "4494698324",
       "company": "Ayedh Dejem Group",
       "title": "Azure Data & AI Solution Architect",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/azure-data-ai-solution-architect-at-ayedh-dejem-group-4494698324?position=3&pageNum=0&refId=hy1ik6ifA725S9wF7FKhsA%3D%3D&trackingId=RnRtwan2%2FB59Q6ZhjknHFQ%3D%3D",
+      "url": "https://ae.linkedin.com/jobs/view/azure-data-ai-solution-architect-at-ayedh-dejem-group-4494698324?position=9&pageNum=2&refId=%2Fo%2Beax3jqtVIYB9x1V28BA%3D%3D&trackingId=%2BDtzvDfD83FrBS02IUjmBg%3D%3D",
       "posted_at": "2026-11-25",
       "description_excerpt": "Azure Data & AI Solution Architect",
       "role_family": "solutions_architecture",
@@ -569,45 +536,12 @@
       }
     },
     {
-      "id": "LinkedIn:4472286130",
-      "source_id": "4472286130",
-      "company": "XenonStack Moments",
-      "title": "Solution Architect, Agentic Systems - Dubai",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/solution-architect-agentic-systems-dubai-at-xenonstack-moments-4472286130?position=5&pageNum=0&refId=lifWQtN7a05%2FFBtSXc1U%2Bg%3D%3D&trackingId=xPIc7TsDlACTLGVOfqyo1w%3D%3D",
-      "posted_at": "2026-09-26",
-      "description_excerpt": "Solution Architect, Agentic Systems - Dubai",
-      "role_family": "solutions_architecture",
-      "match_reason": "solutions architecture",
-      "sponsorship_status": "employer_work_permit",
-      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
-      "compensation": null,
-      "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
-      "score": {
-        "total": 54,
-        "breakdown": {
-          "hands_on_engineering": 6,
-          "ai_cloud": 20,
-          "architecture": 15,
-          "customer_delivery": 3,
-          "profile_skills": 3,
-          "sponsorship": 6,
-          "freshness_source": 1
-        },
-        "sponsorship_red_flag": false,
-        "compensation_status": "not_posted"
-      }
-    },
-    {
       "id": "LinkedIn:4497553264",
       "source_id": "4497553264",
       "company": "Auxo Talent",
       "title": "Lead Solution Architect – Data & AI",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/lead-solution-architect-%E2%80%93-data-ai-at-auxo-talent-4497553264?position=4&pageNum=0&refId=hy1ik6ifA725S9wF7FKhsA%3D%3D&trackingId=lySZCpFaZQ1yXsUNUYjDxw%3D%3D",
+      "url": "https://ae.linkedin.com/jobs/view/lead-solution-architect-%E2%80%93-data-ai-at-auxo-talent-4497553264?position=4&pageNum=0&refId=uLrmmwxXisS0aOshO8OUoA%3D%3D&trackingId=eZC3bJOaU3amLpbpNyZFjg%3D%3D",
       "posted_at": "2026-12-04",
       "description_excerpt": "Lead Solution Architect – Data & AI",
       "role_family": "ai_architecture",
@@ -649,9 +583,9 @@
       "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
       "compensation": null,
       "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
+      "source_status": "source_error",
+      "open_status": "source_error",
+      "stale": true,
       "score": {
         "total": 53,
         "breakdown": {
@@ -665,7 +599,8 @@
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
-      }
+      },
+      "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "LinkedIn:4471964842",
@@ -682,9 +617,9 @@
       "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
       "compensation": null,
       "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
+      "source_status": "source_error",
+      "open_status": "source_error",
+      "stale": true,
       "score": {
         "total": 53,
         "breakdown": {
@@ -698,7 +633,8 @@
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
-      }
+      },
+      "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "LinkedIn:4471981127",
@@ -735,14 +671,14 @@
       "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
-      "id": "LinkedIn:4496200096",
-      "source_id": "4496200096",
-      "company": "Cognizant",
-      "title": "Solutions Architect AI",
+      "id": "LinkedIn:4461698874",
+      "source_id": "4461698874",
+      "company": "EPAM Systems",
+      "title": "Senior AI Cloud Architect",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/solutions-architect-ai-at-cognizant-4496200096?position=4&pageNum=0&refId=lifWQtN7a05%2FFBtSXc1U%2Bg%3D%3D&trackingId=rOAV4PDTt%2F7rZJ9%2FVT4UbQ%3D%3D",
-      "posted_at": "2026-11-30",
-      "description_excerpt": "Solutions Architect AI",
+      "url": "https://ae.linkedin.com/jobs/view/senior-ai-cloud-architect-at-epam-systems-4461698874?position=7&pageNum=2&refId=ZJk%2B3MYuFr8zc9MI0qMVfQ%3D%3D&trackingId=c8uWAsEQeI3q1%2FoUPZqwcg%3D%3D",
+      "posted_at": "2026-09-03",
+      "description_excerpt": "Senior AI Cloud Architect",
       "role_family": "ai_architecture",
       "match_reason": "ai architecture with AI evidence",
       "sponsorship_status": "employer_work_permit",
@@ -753,7 +689,7 @@
       "open_status": "linkedin_active",
       "stale": false,
       "score": {
-        "total": 52,
+        "total": 51,
         "breakdown": {
           "hands_on_engineering": 6,
           "ai_cloud": 20,
@@ -761,40 +697,7 @@
           "customer_delivery": 3,
           "profile_skills": 0,
           "sponsorship": 6,
-          "freshness_source": 2
-        },
-        "sponsorship_red_flag": false,
-        "compensation_status": "not_posted"
-      }
-    },
-    {
-      "id": "LinkedIn:4500197500",
-      "source_id": "4500197500",
-      "company": "ByteDance",
-      "title": "GenAI Solution Architect - BytePlus - South Asia Market",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/genai-solution-architect-byteplus-south-asia-market-at-bytedance-4500197500?position=3&pageNum=0&refId=lifWQtN7a05%2FFBtSXc1U%2Bg%3D%3D&trackingId=h4Z6kHVELEvxc%2BGQz5UXDA%3D%3D",
-      "posted_at": "2026-12-11",
-      "description_excerpt": "GenAI Solution Architect - BytePlus - South Asia Market",
-      "role_family": "solutions_architecture",
-      "match_reason": "solutions architecture with AI evidence",
-      "sponsorship_status": "employer_work_permit",
-      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
-      "compensation": null,
-      "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
-      "score": {
-        "total": 39,
-        "breakdown": {
-          "hands_on_engineering": 6,
-          "ai_cloud": 6,
-          "architecture": 15,
-          "customer_delivery": 3,
-          "profile_skills": 0,
-          "sponsorship": 6,
-          "freshness_source": 3
+          "freshness_source": 1
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
