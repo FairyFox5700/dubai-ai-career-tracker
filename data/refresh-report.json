@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T11:21:04Z",
-  "live_job_count": 22,
+  "generated_at": "2026-12-19T10:47:01Z",
+  "live_job_count": 26,
   "official_count": 13,
-  "linkedin_count": 9,
+  "linkedin_count": 13,
   "sources_ok": [
     "Databricks",
     "OpenAI",
@@ -106,7 +106,7 @@
       "company": "LinkedIn discovery",
       "kind": "linkedin",
       "status": "ok",
-      "live_jobs": 9
+      "live_jobs": 21
     }
   ]
 }
