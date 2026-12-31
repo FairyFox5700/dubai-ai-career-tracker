@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T12:51:37Z",
-  "live_job_count": 13,
-  "official_count": 11,
-  "linkedin_count": 2,
-  "total_with_stale": 16,
+  "generated_at": "2026-12-31T13:08:09Z",
+  "live_job_count": 10,
+  "official_count": 10,
+  "linkedin_count": 0,
+  "total_with_stale": 14,
   "jobs": [
     {
       "id": "Cloudflare:7698880",
@@ -99,39 +99,6 @@
           "profile_skills": 6,
           "sponsorship": 6,
           "freshness_source": 5
-        },
-        "sponsorship_red_flag": false,
-        "compensation_status": "not_posted"
-      }
-    },
-    {
-      "id": "Salesforce:JR359404",
-      "source_id": "JR359404",
-      "company": "Salesforce",
-      "title": "Senior Technical Architect",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/United-Arab-Emirates---Dubai/Senior-Technical-Architect_JR359404-1",
-      "posted_at": "2026-12-02",
-      "description_excerpt": "To get the best candidate experience, please consider applying for a maximum of 3 roles within 12 months to ensure you are not duplicating efforts. Job Category Customer Success Job Details About Salesforce Salesforce is the #1 AI CRM, where humans with agents drive customer success together. Here, ambition meets action. Tech meets trust. And innovation isn’t a buzzword — it’s a way of life. The world of work as we know it is changing and we're looking for Trailblazers who are passionate about bettering business and the world through AI, driving innovation, and keeping Salesforce's core values at the heart of it all. Ready to level-up your career at the company leading workforce transformati",
-      "role_family": "technical_architecture",
-      "match_reason": "technical architecture with customer-delivery and AI evidence",
-      "sponsorship_status": "employer_work_permit",
-      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
-      "compensation": null,
-      "source": "workday",
-      "source_status": "official",
-      "open_status": "verified_open",
-      "stale": false,
-      "score": {
-        "total": 86,
-        "breakdown": {
-          "hands_on_engineering": 20,
-          "ai_cloud": 20,
-          "architecture": 15,
-          "customer_delivery": 15,
-          "profile_skills": 6,
-          "sponsorship": 6,
-          "freshness_source": 4
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
@@ -369,39 +336,6 @@
       }
     },
     {
-      "id": "LinkedIn:4486164397",
-      "source_id": "4486164397",
-      "company": "Property Finder",
-      "title": "Senior Forward Deployed AI Engineer",
-      "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/senior-forward-deployed-ai-engineer-at-property-finder-4486164397?position=8&pageNum=2&refId=HBANErMKLFG0udaQ%2Fcjs5A%3D%3D&trackingId=mwHmsdjwwTi%2BkFhuoBkm8g%3D%3D",
-      "posted_at": "2026-12-25",
-      "description_excerpt": "Senior Forward Deployed AI Engineer",
-      "role_family": "forward_deployed_ai",
-      "match_reason": "forward deployed ai with AI evidence",
-      "sponsorship_status": "employer_work_permit",
-      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
-      "compensation": null,
-      "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
-      "score": {
-        "total": 68,
-        "breakdown": {
-          "hands_on_engineering": 20,
-          "ai_cloud": 20,
-          "architecture": 4,
-          "customer_delivery": 15,
-          "profile_skills": 0,
-          "sponsorship": 6,
-          "freshness_source": 3
-        },
-        "sponsorship_red_flag": false,
-        "compensation_status": "not_posted"
-      }
-    },
-    {
       "id": "NVIDIA:JR2026419",
       "source_id": "JR2026419",
       "company": "NVIDIA",
@@ -484,9 +418,9 @@
       "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
       "compensation": null,
       "source": "linkedin_guest",
-      "source_status": "linkedin_discovery",
-      "open_status": "linkedin_active",
-      "stale": false,
+      "source_status": "source_error",
+      "open_status": "source_error",
+      "stale": true,
       "score": {
         "total": 53,
         "breakdown": {
@@ -500,7 +434,8 @@
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
-      }
+      },
+      "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "LinkedIn:4471964842",
