@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T13:40:56Z",
-  "live_job_count": 10,
+  "generated_at": "2027-01-02T12:15:27Z",
+  "live_job_count": 16,
   "official_count": 10,
-  "linkedin_count": 0,
-  "total_with_stale": 14,
+  "linkedin_count": 6,
+  "total_with_stale": 18,
   "jobs": [
     {
       "id": "Cloudflare:7698880",
@@ -404,12 +404,111 @@
       "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
+      "id": "LinkedIn:4500105401",
+      "source_id": "4500105401",
+      "company": "ByteDance",
+      "title": "Applied AI Architect - Enterprise Agent Vertical",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/applied-ai-architect-enterprise-agent-vertical-at-bytedance-4500105401?position=1&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=RjElkEcS01G%2FgX1FW1DtXw%3D%3D",
+      "posted_at": "2026-12-11",
+      "description_excerpt": "Applied AI Architect - Enterprise Agent Vertical",
+      "role_family": "ai_architecture",
+      "match_reason": "ai architecture with AI evidence",
+      "sponsorship_status": "employer_work_permit",
+      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
+      "compensation": null,
+      "source": "linkedin_guest",
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
+      "score": {
+        "total": 55,
+        "breakdown": {
+          "hands_on_engineering": 6,
+          "ai_cloud": 20,
+          "architecture": 15,
+          "customer_delivery": 3,
+          "profile_skills": 3,
+          "sponsorship": 6,
+          "freshness_source": 2
+        },
+        "sponsorship_red_flag": false,
+        "compensation_status": "not_posted"
+      }
+    },
+    {
+      "id": "LinkedIn:4472286130",
+      "source_id": "4472286130",
+      "company": "XenonStack Moments",
+      "title": "Solution Architect, Agentic Systems - Dubai",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/solution-architect-agentic-systems-dubai-at-xenonstack-moments-4472286130?position=3&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=6hqUPqGrOZfnAAowoDUT4Q%3D%3D",
+      "posted_at": "2026-09-26",
+      "description_excerpt": "Solution Architect, Agentic Systems - Dubai",
+      "role_family": "solutions_architecture",
+      "match_reason": "solutions architecture",
+      "sponsorship_status": "employer_work_permit",
+      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
+      "compensation": null,
+      "source": "linkedin_guest",
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
+      "score": {
+        "total": 54,
+        "breakdown": {
+          "hands_on_engineering": 6,
+          "ai_cloud": 20,
+          "architecture": 15,
+          "customer_delivery": 3,
+          "profile_skills": 3,
+          "sponsorship": 6,
+          "freshness_source": 1
+        },
+        "sponsorship_red_flag": false,
+        "compensation_status": "not_posted"
+      }
+    },
+    {
+      "id": "LinkedIn:4503581812",
+      "source_id": "4503581812",
+      "company": "Delphi Consulting",
+      "title": "Data and AI Solution Architect",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/data-and-ai-solution-architect-at-delphi-consulting-4503581812?position=4&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=OYJKeLit8%2FeBeKpCdQROvw%3D%3D",
+      "posted_at": "2026-12-23",
+      "description_excerpt": "Data and AI Solution Architect",
+      "role_family": "solutions_architecture",
+      "match_reason": "solutions architecture with AI evidence",
+      "sponsorship_status": "employer_work_permit",
+      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
+      "compensation": null,
+      "source": "linkedin_guest",
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
+      "score": {
+        "total": 53,
+        "breakdown": {
+          "hands_on_engineering": 6,
+          "ai_cloud": 20,
+          "architecture": 15,
+          "customer_delivery": 3,
+          "profile_skills": 0,
+          "sponsorship": 6,
+          "freshness_source": 3
+        },
+        "sponsorship_red_flag": false,
+        "compensation_status": "not_posted"
+      }
+    },
+    {
       "id": "LinkedIn:4471981127",
       "source_id": "4471981127",
       "company": "NVIDIA",
       "title": "Solutions Architect - AI Factory, North Africa",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/solutions-architect-ai-factory-north-africa-at-nvidia-4471981127?position=3&pageNum=2&refId=e%2BsHiYRG0jotAxt97VH0Vw%3D%3D&trackingId=KSH6j9rQStUNg0kDJdIxug%3D%3D",
+      "url": "https://ae.linkedin.com/jobs/view/solutions-architect-ai-factory-north-africa-at-nvidia-4471981127?position=5&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=SuqYsLoDptOQN7S15AhmcQ%3D%3D",
       "posted_at": "2026-12-24",
       "description_excerpt": "Solutions Architect - AI Factory, North Africa",
       "role_family": "ai_architecture",
@@ -418,9 +517,9 @@
       "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
       "compensation": null,
       "source": "linkedin_guest",
-      "source_status": "source_error",
-      "open_status": "source_error",
-      "stale": true,
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
       "score": {
         "total": 53,
         "breakdown": {
@@ -434,8 +533,7 @@
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
-      },
-      "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
+      }
     },
     {
       "id": "LinkedIn:4471964842",
@@ -443,7 +541,7 @@
       "company": "NVIDIA",
       "title": "Solutions Architect - AI Factory, South Africa",
       "location": "Dubai, United Arab Emirates",
-      "url": "https://ae.linkedin.com/jobs/view/solutions-architect-ai-factory-south-africa-at-nvidia-4471964842?position=7&pageNum=0&refId=%2B%2FRj9kkRwdyxu5JTGhsFRg%3D%3D&trackingId=oDe%2FKfP9YXdTOddbpBpq0Q%3D%3D",
+      "url": "https://ae.linkedin.com/jobs/view/solutions-architect-ai-factory-south-africa-at-nvidia-4471964842?position=6&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=vzqVP96gLQrZvqBx7mi2wQ%3D%3D",
       "posted_at": "2026-12-26",
       "description_excerpt": "Solutions Architect - AI Factory, South Africa",
       "role_family": "ai_architecture",
@@ -452,9 +550,9 @@
       "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
       "compensation": null,
       "source": "linkedin_guest",
-      "source_status": "source_error",
-      "open_status": "source_error",
-      "stale": true,
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
       "score": {
         "total": 53,
         "breakdown": {
@@ -468,8 +566,40 @@
         },
         "sponsorship_red_flag": false,
         "compensation_status": "not_posted"
-      },
-      "stale_reason": "HTTPError: HTTP Error 429: Too Many Requests"
+      }
+    },
+    {
+      "id": "LinkedIn:4500197500",
+      "source_id": "4500197500",
+      "company": "ByteDance",
+      "title": "GenAI Solution Architect - BytePlus - South Asia Market",
+      "location": "Dubai, United Arab Emirates",
+      "url": "https://ae.linkedin.com/jobs/view/genai-solution-architect-byteplus-south-asia-market-at-bytedance-4500197500?position=2&pageNum=0&refId=BPZiFUdVhQOnt%2FIBaVkygw%3D%3D&trackingId=fe36riagfGOClmpOUxtQfg%3D%3D",
+      "posted_at": "2026-12-11",
+      "description_excerpt": "GenAI Solution Architect - BytePlus - South Asia Market",
+      "role_family": "solutions_architecture",
+      "match_reason": "solutions architecture with AI evidence",
+      "sponsorship_status": "employer_work_permit",
+      "sponsorship_evidence": "UAE employment normally uses an employer-sponsored work-permit and residence-visa pathway; this listing does not state the employer's sponsorship commitment.",
+      "compensation": null,
+      "source": "linkedin_guest",
+      "source_status": "linkedin_discovery",
+      "open_status": "linkedin_active",
+      "stale": false,
+      "score": {
+        "total": 38,
+        "breakdown": {
+          "hands_on_engineering": 6,
+          "ai_cloud": 6,
+          "architecture": 15,
+          "customer_delivery": 3,
+          "profile_skills": 0,
+          "sponsorship": 6,
+          "freshness_source": 2
+        },
+        "sponsorship_red_flag": false,
+        "compensation_status": "not_posted"
+      }
     }
   ]
 }
